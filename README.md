@@ -5,8 +5,8 @@
 
 <div align="center">
 
-<!-- 1. Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,100:00D2FF&height=200&section=header&text=Mohammad%20Faizan&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%26%20Cloud%20Engineer&descSize=20&descAlignY=62&animation=twinkling" width="100%" alt="Mohammad Faizan" />
+<!-- 1. Waving Gradient Banner (Local SVG for 100% reliability) -->
+<img src="./assets/banner.svg" width="100%" alt="Mohammad Faizan" />
 
 <!-- 2. Dual Animated Typing SVGs -->
 <a href="https://github.com/Mohammad1faizan">

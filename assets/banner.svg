@@ -1,0 +1,21 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1120"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+    <filter id="shadow3d" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="220" rx="16" fill="url(#bgGrad)"/>
+  <path d="M0,165 C300,210 600,120 900,175 C1050,200 1140,165 1200,150 L1200,220 L0,220 Z" fill="#0A1120" fill-opacity="0.35"/>
+  <path d="M0,185 C350,145 750,215 1200,170 L1200,220 L0,220 Z" fill="#0A1120" fill-opacity="0.55"/>
+  <text x="600" y="98" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF" filter="url(#shadow3d)" letter-spacing="1.5">
+    Mohammad Faizan
+  </text>
+  <text x="600" y="142" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#E0F2FE" letter-spacing="1">
+    DevOps &amp; Cloud Engineer  |  Azure Landing Zones  |  Zero Trust  |  Multi-Cloud
+  </text>
+</svg>
