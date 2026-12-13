@@ -8,6 +8,10 @@
 <!-- 1. Waving Gradient Banner (Local SVG for 100% reliability) -->
 <img src="./assets/banner.svg" width="100%" alt="Mohammad Faizan" />
 
+<br/>
+<img src="./assets/profile.jpg" width="150" height="150" alt="Mohammad Faizan" style="border-radius: 50%;" />
+<br/>
+
 <!-- 2. Dual Animated Typing SVGs -->
 <a href="https://github.com/Mohammad1faizan">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=1000&color=00D2FF&center=true&vCenter=true&width=850&lines=DevOps+Engineer+%26+Cloud+Infrastructure+Architect;Azure+Landing+Zones+%7C+Terraform+IaC+%7C+Zero+Trust+IAM;Multi-Cloud+Networking+%26+Enterprise+BCDR+Engineering" alt="Typing SVG 1" />
